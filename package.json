@@ -12,14 +12,14 @@
   },
   "dependencies": {
     "@astrojs/check": "0.9.12",
-    "@fullhuman/postcss-purgecss": "8.0.0",
+    "@fullhuman/postcss-purgecss": "9.1.0",
     "@popperjs/core": "2.11.8",
     "@types/bootstrap": "5.2.11",
-    "astro": "7.4.2",
-    "bootstrap": "5.3.8",
+    "astro": "7.4.11",
+    "bootstrap": "5.3.9",
     "postcss": "8.5.32",
-    "prettier": "3.9.10",
+    "prettier": "3.10.1",
     "prettier-plugin-astro": "1.1.2",
-    "sass": "1.106.1"
+    "sass": "1.108.2"
   }
 }
